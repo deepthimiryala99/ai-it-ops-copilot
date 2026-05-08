@@ -1,0 +1,6 @@
+ticket_id,issue,category,priority,status,resolution_time_hours
+101,User unable to login to SAP,Access,High,Resolved,4
+102,VPN not connecting,Network,Medium,Open,6
+103,Printer not working,Hardware,Low,Resolved,2
+104,Microsoft Outlook crashing,Software,Medium,Resolved,3
+105,Password reset request,Access,Low,Resolved,1
